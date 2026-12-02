@@ -43,7 +43,6 @@ automatically from plain English, or explicitly via `/jarvis`.
 ```
 SKILL.md                        # trigger description + core rules + common-requests dispatch
 references/
-  first-time-setup.md           # scaffolding a brand-new portfolio folder, step by step
   templates.md                  # the three vault note templates (Project, Skill, Log)
   publishing.md                 # vault → hub rules, hub structure, and pre-publish checks
 ```
