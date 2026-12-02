@@ -1,4 +1,4 @@
-# portfolio-manager: a Claude Code skill for managing a dev portfolio
+# jarvis: a Claude Code skill for managing a dev portfolio
 
 A Claude Code skill that turns a folder into a self-maintaining developer portfolio: an Obsidian
 vault as the source of truth for projects, skills, and progress logs; a generated public "hub"
@@ -24,9 +24,10 @@ or letting it rot instead. This skill treats the portfolio like a small build pi
 
 ## Usage
 
-Copy this repo into `~/.claude/skills/portfolio-manager/`, then from a portfolio folder:
+Copy this repo into `~/.claude/skills/jarvis/`, then from a portfolio folder (e.g. `~/Desktop/portfolio/`):
 
 ```
+/jarvis
 add a new project called my-cool-app
 sync my portfolio to GitHub
 log what I learned today
@@ -34,7 +35,8 @@ audit my skills
 ```
 
 Point a project's own `CLAUDE.md` at this skill (or drop this folder directly into
-`~/.claude/skills/`) and Claude Code picks up the right behavior for all of the above.
+`~/.claude/skills/`) and Claude Code picks up the right behavior for all of the above — either
+automatically from plain English, or explicitly via `/jarvis`.
 
 ## Repository layout
 
